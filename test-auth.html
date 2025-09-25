@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Authentication Test</title>
+    <script>
+        function testAuth() {
+            // Test localStorage for user storage
+            const testUsers = [
+                {
+                    projectId: 'pm-internship-portal',
+                    uid: 'test_user_123',
+                    name: 'Test User',
+                    email: 'test@example.com',
+                    password: 'password123',
+                    createdTime: Date.now(),
+                    lastLoginTime: Date.now()
+                }
+            ];
+            
+            // Save test user
+            localStorage.setItem('pm-users', JSON.stringify(testUsers));
+            console.log('Test user created:', testUsers[0].email);
+            
+            // Simulate login
+            const users = JSON.parse(localStorage.getItem('pm-users') || '[]');
+            const user = users.find(u => u.email === 'test@example.com' && u.password === 'password123');
+            
+            if (user) {
+                console.log('Login test successful:', user.email);
+            } else {
+                console.log('Login test failed');
+            }
+            
+            // Cleanup
+            localStorage.removeItem('pm-users');
+        }
+    </script>
+</head>
+<body>
+    <h1>Authentication Test</h1>
+    <button onclick="testAuth()">Test Authentication Logic</button>
+    <p>Check browser console for results</p>
+</body>
+</html>

@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Digital Policy Research Intern",
+    "company": "Ministry of Electronics & IT",
+    "ministry": "Ministry of Electronics & IT",
+    "location": "New Delhi",
+    "type": "Remote",
+    "duration": "6 months",
+    "stipend": "₹25,000/month",
+    "description": "Work on cutting-edge digital governance policies and contribute to India's digital transformation journey. Research emerging technologies and their policy implications.",
+    "requirements": [
+      "Bachelor's degree in Public Policy, Computer Science, or related field",
+      "Strong analytical and research skills",
+      "Understanding of digital technologies",
+      "Excellent communication skills"
+    ],
+    "skills": ["Policy Research", "Digital Governance", "Data Analysis", "Report Writing"],
+    "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=400&fit=crop",
+    "posted": "2024-01-15",
+    "deadline": "2024-02-15",
+    "status": "open"
+  },
+  {
+    "id": 2,
+    "title": "Healthcare Innovation Intern",
+    "company": "Ministry of Health & Family Welfare",
+    "ministry": "Ministry of Health & Family Welfare",
+    "location": "Mumbai",
+    "type": "Hybrid",
+    "duration": "4 months",
+    "stipend": "₹22,000/month",
+    "description": "Support innovative healthcare initiatives and digital health programs. Work with cross-functional teams to improve healthcare delivery systems across India.",
+    "requirements": [
+      "Background in Healthcare, Biotechnology, or Public Health",
+      "Knowledge of healthcare systems",
+      "Project management skills",
+      "Passion for healthcare innovation"
+    ],
+    "skills": ["Healthcare Systems", "Project Management", "Data Analysis", "Innovation"],
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&h=400&fit=crop",
+    "posted": "2024-01-20",
+    "deadline": "2024-02-20",
+    "status": "open"
+  },
+  {
+    "id": 3,
+    "title": "Sustainable Development Intern",
+    "company": "Ministry of Environment & Climate Change",
+    "ministry": "Ministry of Environment & Climate Change",
+    "location": "Bangalore",
+    "type": "On-site",
+    "duration": "5 months",
+    "stipend": "₹28,000/month",
+    "description": "Contribute to India's sustainability goals and climate action plans. Research renewable energy solutions and environmental impact assessments.",
+    "requirements": [
+      "Environmental Science, Engineering, or related field",
+      "Understanding of sustainability principles",
+      "Research and analytical skills",
+      "Commitment to environmental causes"
+    ],
+    "skills": ["Environmental Research", "Sustainability", "Climate Policy", "GIS"],
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=400&fit=crop",
+    "posted": "2024-01-25",
+    "deadline": "2024-02-25",
+    "status": "open"
+  },
+  {
+    "id": 4,
+    "title": "Financial Inclusion Intern",
+    "company": "Reserve Bank of India",
+    "ministry": "Reserve Bank of India",
+    "location": "Chennai",
+    "type": "Hybrid",
+    "duration": "6 months",
+    "stipend": "₹30,000/month",
+    "description": "Work on financial literacy programs and digital payment solutions. Support initiatives to improve financial access for underserved communities.",
+    "requirements": [
+      "Economics, Finance, or Business Administration background",
+      "Understanding of financial systems",
+      "Strong quantitative skills",
+      "Interest in financial inclusion"
+    ],
+    "skills": ["Financial Analysis", "Data Modeling", "Policy Research", "Digital Payments"],
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=400&fit=crop",
+    "posted": "2024-01-30",
+    "deadline": "2024-03-01",
+    "status": "open"
+  },
+  {
+    "id": 5,
+    "title": "Urban Planning Innovation Intern",
+    "company": "Ministry of Housing & Urban Affairs",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "location": "Hyderabad",
+    "type": "On-site",
+    "duration": "4 months",
+    "stipend": "₹24,000/month",
+    "description": "Support smart city initiatives and urban development projects. Work on data-driven solutions for urban challenges and sustainable city planning.",
+    "requirements": [
+      "Urban Planning, Architecture, or Civil Engineering background",
+      "Knowledge of GIS and urban analytics",
+      "Creative problem-solving skills",
+      "Understanding of smart city concepts"
+    ],
+    "skills": ["Urban Planning", "GIS", "Smart Cities", "Data Visualization"],
+    "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=400&fit=crop",
+    "posted": "2024-02-01",
+    "deadline": "2024-03-05",
+    "status": "open"
+  },
+  {
+    "id": 6,
+    "title": "Agricultural Technology Intern",
+    "company": "Ministry of Agriculture",
+    "ministry": "Ministry of Agriculture",
+    "location": "Pune",
+    "type": "Hybrid",
+    "duration": "5 months",
+    "stipend": "₹26,000/month",
+    "description": "Support digital agriculture initiatives and precision farming technologies. Work on solutions to modernize farming practices and improve agricultural productivity.",
+    "requirements": [
+      "Agricultural Engineering, Computer Science, or related field",
+      "Interest in agricultural technologies",
+      "Understanding of IoT and sensors",
+      "Problem-solving mindset"
+    ],
+    "skills": ["Agricultural Technology", "IoT", "Data Analytics", "Precision Farming"],
+    "image": "https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=800&h=400&fit=crop",
+    "posted": "2024-02-05",
+    "deadline": "2024-03-10",
+    "status": "open"
+  }
+]

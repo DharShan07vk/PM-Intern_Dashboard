@@ -1,0 +1,261 @@
+/**
+ * =====================================
+ *         UI DESIGN SYSTEM
+ * =====================================
+ * 
+ * Project: PM Internship India Portal
+ * Type: Professional Government Portal
+ * 
+ * DESIGN PHILOSOPHY
+ * -----------------
+ * Core Principle: Premium Government Services with Modern Excellence
+ * Design Style: Glass Morphism with Neumorphic Elements
+ * Emotion Goal: Trust, Innovation, Professional Excellence
+ * 
+ * COLOR SYSTEM (HSL FORMAT)
+ * -------------
+ * Primary: 220 85% 57% - Deep Blue (Government Authority)
+ * Secondary: 270 60% 70% - Royal Purple (Innovation)
+ * Accent: 340 75% 68% - Warm Rose (Energy & Action)
+ * Success: 142 76% 36% - Forest Green (Achievement)
+ * Warning: 38 92% 50% - Amber (Attention)
+ * Error: 0 72% 51% - Coral Red (Alerts)
+ * 
+ * NEUTRAL PALETTE
+ * ---------------
+ * Background: 240 10% 3.9% - Deep Charcoal
+ * Surface: 240 4.8% 95.9% - Pure White
+ * Muted: 240 4.8% 95.9% - Light Gray
+ * Border: 240 5.9% 90% - Subtle Gray
+ * 
+ * TYPOGRAPHY
+ * ----------
+ * Display: Inter (Headlines, Bold)
+ * Body: Inter (Content, Regular)
+ * Code: JetBrains Mono
+ * 
+ * INTERACTIONS
+ * ------------
+ * Transitions: 300ms cubic-bezier(0.4, 0, 0.2, 1)
+ * Micro-animations: 200ms ease-out
+ * Page transitions: 500ms ease-in-out
+ * States: Complete coverage with smooth animations
+ * ====================================
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  /* Glass Morphism Effects */
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/20;
+  }
+  
+  .glass-dark {
+    @apply bg-black/10 backdrop-blur-md border border-white/10;
+  }
+  
+  /* Neumorphic Elements */
+  .neuro-light {
+    box-shadow: 
+      8px 8px 16px rgba(163, 177, 198, 0.6),
+      -8px -8px 16px rgba(255, 255, 255, 0.5);
+  }
+  
+  .neuro-dark {
+    box-shadow: 
+      8px 8px 16px rgba(0, 0, 0, 0.25),
+      -8px -8px 16px rgba(255, 255, 255, 0.05);
+  }
+  
+  /* Gradient Meshes */
+  .gradient-mesh {
+    background: linear-gradient(135deg, 
+      hsl(220, 85%, 57%) 0%,
+      hsl(270, 60%, 70%) 35%,
+      hsl(340, 75%, 68%) 100%);
+  }
+  
+  .gradient-mesh-subtle {
+    background: linear-gradient(135deg, 
+      hsl(220, 85%, 97%) 0%,
+      hsl(270, 60%, 98%) 35%,
+      hsl(340, 75%, 98%) 100%);
+  }
+  
+  /* Animation Utilities */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  .animate-bounce-subtle {
+    animation: bounce-subtle 2s infinite;
+  }
+  
+  /* 3D Transform Effects */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  
+  .transform-3d {
+    transform-style: preserve-3d;
+  }
+  
+  /* Magnetic Button Base */
+  .magnetic-button {
+    transition: transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  
+  /* Scroll Indicators */
+  .scroll-indicator {
+    @apply absolute bottom-8 left-1/2 transform -translate-x-1/2;
+    animation: bounce-subtle 2s infinite;
+  }
+}
+
+/* Custom Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes bounce-subtle {
+  0%, 100% { 
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% { 
+    transform: translateY(-10px);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* Loading States */
+.skeleton {
+  @apply bg-muted animate-pulse rounded;
+}
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: shimmer 2s infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted/30;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full hover:bg-primary/50;
+}
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 10% 3.9%;
+  --primary: 220 85% 57%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 270 60% 70%;
+  --secondary-foreground: 222.2 84% 4.9%;
+  --muted: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 46.1%;
+  --accent: 340 75% 68%;
+  --accent-foreground: 240 5.9% 10%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 5.9% 90%;
+  --input: 240 5.9% 90%;
+  --ring: 220 85% 57%;
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --card: 240 10% 3.9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 240 10% 3.9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 220 85% 57%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 270 60% 70%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 240 3.7% 15.9%;
+  --muted-foreground: 240 5% 64.9%;
+  --accent: 340 75% 68%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 3.7% 15.9%;
+  --input: 240 3.7% 15.9%;
+  --ring: 220 85% 57%;
+}
